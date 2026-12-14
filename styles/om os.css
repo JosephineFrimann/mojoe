@@ -1,0 +1,715 @@
+/* ========================================
+   1. FARVER OG GRUNDINDSTILLINGER
+======================================== */
+
+:root {
+  --cream: #f6f6ef;
+  --green: #176345;
+  --green-dark: #15583f;
+  --sage: #dce7dc;
+  --sage-light: #e7eee6;
+  --line: #c9cec4;
+  --text: #283b30;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.container {
+  width: 88%;
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ========================================
+   2. HEADER OG NAVIGATION
+======================================== */
+
+.header {
+  min-height: 50px;
+  padding: 10px 6.3%;
+  background: var(--sage);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.logo {
+  color: var(--green);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -1.7px;
+  line-height: 1;
+  display: inline-block;
+  transform: rotate(-9deg);
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 29px;
+}
+
+.navigation a {
+  font-size: 9px;
+  color: var(--green-dark);
+  white-space: nowrap;
+}
+
+.navigation .active {
+  border-bottom: 1px solid #9aab9a;
+  padding-bottom: 7px;
+}
+
+.navigation .language span {
+  padding: 0 3px;
+  color: #78877b;
+}
+
+.navigation .book-button {
+  background: var(--green);
+  color: white;
+  padding: 10px 28px;
+  border-radius: 2px;
+  min-width: 96px;
+  text-align: center;
+}
+
+.navigation .book-button:hover,
+.submit-button:hover {
+  background: var(--green-dark);
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* ========================================
+   3. GRØNNE FIRKANTER
+======================================== */
+
+.stripe {
+  height: 7px;
+  background: repeating-linear-gradient(90deg, var(--green) 0, var(--green) 7px, transparent 7px, transparent 14px);
+}
+
+/* ========================================
+   4. VELKOMMEN TIL MOJOE
+======================================== */
+
+.welcome {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  gap: 14%;
+  align-items: start;
+  padding-top: 32px;
+  padding-bottom: 60px;
+}
+
+.welcome-text h1 {
+  font-size: clamp(3.5rem, 5vw, 4.5rem);
+  line-height: 1.08;
+  font-weight: 400;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: var(--green);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  margin-bottom: 12px;
+}
+
+.eyebrow-line {
+  height: 1px;
+  background: var(--line);
+  flex: 1;
+}
+
+h1,
+h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 400;
+  color: var(--green);
+}
+
+h1 {
+  font-size: clamp(36px, 4.5vw, 42px);
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+/* ========================================
+   5. KONTAKT OG ÅBNINGSTIDER
+======================================== */
+
+.contact-hours {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17%;
+  padding-bottom: 56px;
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.contact-info p {
+  font-size: 9px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.contact-info a {
+  text-decoration: underline;
+  color: var(--green);
+}
+
+.hours-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid #d0d2c9;
+  padding: 6px 0;
+  font-size: 9px;
+}
+
+.hours-row span:last-child {
+  white-space: nowrap;
+}
+
+/* ========================================
+   6. KONTAKTFORMULAR
+======================================== */
+
+.contact-form-section {
+  background: var(--sage-light);
+  border-radius: 9px;
+  padding: 16px 3.8%;
+  margin-bottom: 40px;
+}
+
+.form-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+  margin-bottom: 17px;
+}
+
+.contact-form-section input,
+.contact-form-section textarea {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #d0dbd0;
+  border-radius: 6px;
+  padding: 6px 11px;
+  color: var(--text);
+  font-size: 9px;
+  outline-color: var(--green);
+}
+
+.contact-form-section input {
+  height: 24px;
+}
+
+.contact-form-section textarea {
+  height: 73px;
+  display: block;
+  resize: vertical;
+  margin-bottom: 7px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--green);
+  opacity: 1;
+}
+
+.submit-button {
+  background: var(--green);
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding: 7px 16px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.form-status {
+  color: var(--green);
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+/* ========================================
+   7. VIRKSOMHEDSAFTALER
+======================================== */
+
+.business-section {
+  border-top: 1px solid #999e93;
+  padding-top: 43px;
+  padding-bottom: 39px;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 9%;
+  align-items: center;
+}
+
+.business-content h2 {
+  margin-bottom: 10px;
+}
+
+.business-content > p {
+  font-size: 9px;
+  line-height: 1.55;
+  margin-bottom: 11px;
+  max-width: 370px;
+}
+
+.business-form {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.business-form input,
+.business-form textarea {
+  width: 100%;
+  background: #e6ebe3;
+  color: var(--text);
+  border: none;
+  border-radius: 13px;
+  padding: 9px 13px;
+  font-size: 9px;
+  outline: 1px solid transparent;
+}
+
+.business-form input:focus,
+.business-form textarea:focus {
+  outline-color: #9eb49e;
+}
+
+.business-form input {
+  height: 24px;
+}
+
+.business-form textarea {
+  height: 35px;
+  resize: vertical;
+}
+
+.business-form .submit-button {
+  align-self: flex-start;
+}
+
+/* ========================================
+   8. FOOTER
+======================================== */
+
+.footer {
+  background: var(--sage);
+  color: var(--green-dark);
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.4fr 1.3fr 1.2fr 0.9fr 0.9fr;
+  gap: 24px;
+  padding-top: 34px;
+  padding-bottom: 34px;
+}
+
+.footer-brand .logo {
+  font-size: 32px;
+  margin-bottom: 28px;
+}
+
+.footer-brand p {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 11px;
+}
+
+.footer-column h3 {
+  font-size: 7px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  margin-bottom: 13px;
+}
+
+.footer-column p {
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.footer-column a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  border-top: 1px solid #aebdae;
+  padding-top: 13px;
+  padding-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 7px;
+}
+
+/* ========================================
+   9. MOBILVERSION
+======================================== */
+
+@media (max-width: 650px) {
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .header {
+    padding: 15px 18px;
+    flex-wrap: wrap;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: transparent;
+    border: 1px solid #aab9a9;
+    color: var(--green);
+    border-radius: 3px;
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+
+  .navigation {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .navigation.open {
+    display: flex;
+  }
+
+  .navigation a {
+    padding: 12px 0;
+    border-bottom: 1px solid #c8d3c7;
+    font-size: 12px;
+  }
+
+  .navigation .active {
+    padding-bottom: 12px;
+  }
+
+  .navigation .book-button {
+    margin-top: 10px;
+    padding: 12px;
+  }
+
+  .welcome {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-top: 20px;
+    padding-bottom: 40px;
+  }
+
+  .welcome-text {
+    padding-top: 10px;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    background: transparent;
+    overflow: hidden;
+  }
+
+  .hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    background: transparent;
+  }
+
+  .contact-hours {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-bottom: 38px;
+  }
+
+  h2 {
+    font-size: 27px;
+  }
+
+  .contact-info p,
+  .hours-row {
+    font-size: 11px;
+  }
+
+  .contact-form-section {
+    padding: 16px;
+    margin-bottom: 35px;
+  }
+
+  .form-top {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .contact-form-section input {
+    height: 36px;
+  }
+
+  .contact-form-section textarea {
+    height: 100px;
+  }
+
+  .business-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-top: 35px;
+    padding-bottom: 35px;
+  }
+
+  .business-content > p {
+    font-size: 11px;
+  }
+
+  .business-form input {
+    height: 35px;
+  }
+
+  .business-form textarea {
+    height: 65px;
+  }
+
+  .plant-illustration {
+    max-width: 250px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 18px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-brand .logo {
+    margin-bottom: 15px;
+  }
+
+  .footer-column h3 {
+    font-size: 9px;
+  }
+
+  .footer-column p {
+    font-size: 10px;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 9px;
+  }
+}
+
+/* Almindelig tekst under overskrifterne */
+.contact-info p,
+.business-content p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Åbningstider */
+.hours-row {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  padding: 10px 0;
+}
+
+/* Formularfelter */
+.contact-form-section input,
+.contact-form-section textarea,
+.business-form input,
+.business-form textarea {
+  font-size: 0.95rem;
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+  .welcome-text h1 {
+    font-size: clamp(2.8rem, 9vw, 3.5rem);
+  }
+
+  .contact-info h2,
+  .opening-hours h2,
+  .business-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .contact-info p,
+  .business-content p {
+    font-size: 0.95rem;
+  }
+}
+
+.welcome {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.welcome-text,
+.hero-image {
+  min-width: 0;
+}
+
+.hero-image img {
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .welcome {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+.plant-illustration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  width: 100%;
+}
+
+/* Gør bladet større ved siden af virksomhedsaftaler */
+.business-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.business-content {
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .business-section {
+    grid-template-columns: 1fr;
+  }
+
+  .plant-illustration img {
+    width: 100% !important;
+    max-width: 500px !important;
+  }
+}
+
+/* VIRKSOMHEDSAFTALER OG STORT BILLEDE */
+.business-section {
+  border-top: 1px solid #999e93;
+  padding-top: 43px;
+  padding-bottom: 39px;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 3%;
+  align-items: center;
+}
+
+.business-content {
+  min-width: 0;
+}
+
+.plant-illustration {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plant-illustration img {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Mobil */
+@media (max-width: 650px) {
+  .business-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .plant-illustration img {
+    width: 100%;
+    max-width: 450px;
+  }
+}
