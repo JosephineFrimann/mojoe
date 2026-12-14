@@ -23,14 +23,17 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  background-color: #ffffff;
-  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  background-color: #126845;
+  box-shadow: 0 12px 12px rgba(0, 0, 0, 0.1);
   z-index: 10;
-
-  .logo img {
-    width: 50px;
-    height: 50px;
+  @media (width > 800px) {
+    padding-inline: 4rem;
   }
+}
+
+.logo img {
+  width: auto;
+  height: 50px;
 }
 
 nav {
@@ -78,7 +81,7 @@ nav {
   a {
     display: block;
     padding: 10px;
-    color: #126845;
+    color: #ffffff;
     text-decoration: none;
     transition: color 0.3s;
     text-align: end;
