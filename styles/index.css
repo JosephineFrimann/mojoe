@@ -1,3 +1,428 @@
-body {
-  background-color: blue;
+/* teksts størrelse og farver */
+h1,
+h3,
+h2 {
+  font-family: "playfair display";
+  font-weight: 300;
+  color: #126845;
+  margin: 0px;
+}
+
+h2 {
+  @media (width > 800px) {
+    font-size: 2.8rem;
+  }
+}
+
+h3 {
+  font-size: 0.8rem;
+  font-style: italic;
+  @media (width > 800px) {
+    font-size: 1.2rem;
+  }
+}
+
+h1 {
+  font-size: 1.6rem;
+  font-weight: bold;
+  @media (width > 800px) {
+    font-size: 4rem;
+  }
+}
+
+p {
+  font-family: "nunito sans";
+  @media (width > 800px) {
+    font-size: 1.2rem;
+  }
+}
+
+@media (width > 800px) {
+  main {
+    margin-inline: 4rem;
+  }
+}
+
+a {
+  font-family: "playfair display";
+  font-weight: bold;
+}
+
+/* knapper */
+.book-bord-knap,
+.se-menu-knap,
+.drikkekort-knap {
+  transition: all 0.3s ease;
+}
+
+.book-bord-knap:hover,
+.se-menu-knap:hover,
+.drikkekort-knap:hover {
+  transform: translateY(-5px);
+  opacity: 0.8;
+  background-color: #ebc27e;
+}
+
+/* hero */
+.hero-container {
+  overflow: clip;
+  height: auto;
+  position: relative;
+}
+
+.hero {
+  width: 100%;
+  height: auto;
+  margin-bottom: 3rem;
+  animation: move 1s linear both;
+  animation-range: move 1s linear both;
+  animation-range: 0 100vh;
+  animation-timeline: scroll();
+
+  @media (width > 800px) {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    margin-bottom: 9rem;
+  }
+}
+
+@keyframes move {
+  to {
+    translate: 0 75vh;
+    opacity: 0;
+  }
+}
+
+.hero-h1 {
+  position: absolute;
+  z-index: 5;
+  top: 40%;
+  left: 5%;
+  color: #ebc27e;
+}
+
+/* book bord del */
+
+.book-bord-del {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-inline: 1rem;
+  gap: 1rem;
+  margin-top: 4rem;
+  margin-bottom: 3rem;
+  @media (width > 800px) {
+    gap: 3rem;
+    margin-bottom: 9rem;
+  }
+}
+
+.book-bord-img {
+  width: 85%;
+  height: auto;
+  object-fit: cover;
+
+  @media (width > 800px) {
+    max-width: 700px;
+  }
+}
+
+.book-bord-knap {
+  background-color: #126845;
+  text-decoration: none;
+  color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  padding-inline: 2.8rem;
+  padding-block: 0.7rem;
+  display: inline-block;
+  text-align: center;
+  margin-bottom: 5rem;
+  margin-top: 1.5rem;
+
+  @media (width > 800px) {
+    font-size: 1.3rem;
+    padding-block: 1.5rem;
+    padding-inline: 4rem;
+  }
+}
+
+@media (width > 800px) {
+  .book-bord-tekst {
+    align-self: center;
+  }
+}
+
+/* se menu del */
+.se-menu-del {
+  position: relative;
+  margin-bottom: 5rem;
+  @media (width > 800px) {
+    margin-bottom: 9rem;
+  }
+}
+
+.se-menu-img {
+  width: 100%;
+  height: auto;
+  /* margin-bottom: 5rem; */
+  object-fit: cover;
+
+  @media (width > 800px) {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    /* margin-bottom: 9rem; */
+  }
+}
+
+.se-menu-knap {
+  position: absolute;
+  bottom: 0%;
+  right: 0%;
+  background-color: #dce5d9;
+  text-decoration: none;
+  color: #292824;
+  border-radius: 15px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  padding-inline: 2.8rem;
+  padding-block: 0.7rem;
+  margin: 20px;
+
+  @media (width > 800px) {
+    /* bottom: -215%;
+    left: 65%; */
+    padding-block: 1.5rem;
+    padding-inline: 6rem;
+    font-size: 1.8rem;
+    margin-bottom: 80px;
+    margin-right: 2rem;
+    font-size: 1.3rem;
+  }
+}
+
+/* tilbud lige nu hos mojoe */
+
+.karrusel-overskrift {
+  margin-inline: 1rem;
+  margin-bottom: 1rem;
+  @media (width > 800px) {
+    margin-inline: 8rem;
+  }
+}
+
+.tilbud-karrusel {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  margin-inline: 1rem;
+  margin-bottom: 5rem;
+
+  @media (width > 800px) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-inline: 8rem;
+    margin-bottom: 9rem;
+  }
+}
+
+.tilbud1,
+.tilbud2,
+.tilbud3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  overflow: hidden;
+}
+
+.tilbud-karrusel img {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.tilbud1:hover img,
+.tilbud2:hover img,
+.tilbud3:hover img {
+  transform: scale(1.08);
+}
+
+.karrusel-tekst1,
+.karrusel-tekst2,
+.karrusel-tekst3 {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: end;
+  padding-inline: 1rem;
+  line-height: 90%;
+  text-align: center;
+  background-color: rgba(247, 245, 239, 0.8);
+  /* height: 100px; */
+  min-height: 160px;
+  z-index: 2;
+
+  @media (width > 800px) {
+    line-height: 130%;
+    padding-inline: 1.5rem;
+    padding-block: 1.5rem;
+  }
+}
+
+.tilbud-karrusel h3 {
+  margin-inline: 1rem;
+  margin-block: 0.5rem;
+  color: #292824;
+  font-weight: bolder;
+  font-size: 1.2rem;
+
+  @media (width > 800px) {
+    font-size: 1.5rem;
+  }
+}
+
+.tilbud-karrusel p {
+  margin-block: 0 0.5rem;
+}
+
+.tilbud3 {
+  display: none;
+
+  @media (width > 800px) {
+    display: grid;
+  }
+}
+
+/* drikkekortet */
+
+.se-drikke-tekst {
+  color: #ffffff;
+  margin-inline: 1rem;
+  margin-bottom: 5rem;
+}
+
+.se-drikke-tekst h2 {
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.se-drikke-tekst h3 {
+  color: #ffffff;
+  margin-block: 1rem 0.4rem;
+}
+
+.se-drikke-tekst p {
+  margin-bottom: 2rem;
+}
+
+.drikkekort-del {
+  background-color: #126845;
+  padding-block: 2rem;
+  padding-inline: 1rem;
+  margin-bottom: 4rem;
+
+  @media (width > 800px) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+    padding-inline: 10rem;
+    margin-block: 5rem;
+    margin-inline: -4rem;
+  }
+}
+
+.drikkekort-knap {
+  border: 1px solid #126845;
+  background-color: #dce5d9;
+  text-decoration: none;
+  color: #292824;
+  border-radius: 15px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  padding-inline: 2.8rem;
+  padding-block: 0.7rem;
+  display: inline-block;
+
+  @media (width > 800px) {
+    font-size: 1.3rem;
+    padding-block: 1.5rem;
+    padding-inline: 4rem;
+  }
+}
+
+.drikkekort-img {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-block: 3rem 1rem;
+  padding-inline: 1rem;
+  gap: 20px;
+
+  @media (width > 800px) {
+    grid-template-columns: 2fr 1fr 2fr;
+    grid-template-rows: 2fr 2fr 2fr;
+    .drikkekort-billede1 {
+      grid-column: 1/3;
+      grid-row: 1/3;
+    }
+    .drikkekort-billede2 {
+      grid-column: 2/4;
+      grid-row: 2/4;
+    }
+  }
+}
+
+.drikkekort-img img {
+  width: 100%;
+  height: 95%;
+}
+
+/* godt at vide */
+
+.godt-at-vide-del {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-inline: 1rem;
+
+  @media (width > 800px) {
+    gap: 4rem;
+    margin-bottom: 9rem;
+  }
+}
+
+.tekst-boks {
+  background-color: #dce5d9;
+  margin-block: 1rem;
+  padding-inline: 1rem;
+  padding-block: 2rem;
+  border: 2px dotted #126845;
+
+  @media (width > 800px) {
+    border: 4px dotted #126845;
+    align-self: center;
+  }
+}
+
+.godt-at-vide-img img {
+  width: 100%;
+  height: auto;
+  margin-block: 1rem;
+  margin-top: 4rem;
+}
+
+.tekst-boks h2 {
+  border-bottom: 1px solid #126845;
+  margin-bottom: 1rem;
+  padding-block: 0rem 0.8rem;
+}
+
+.tekst-boks p {
+  margin-block: 0rem 1.5rem;
+  border-bottom: 1px solid #126845;
+  padding-block: 0.5rem;
+}
+
+#mail {
+  border-bottom: none;
 }
