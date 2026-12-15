@@ -1,0 +1,77 @@
+/*************** reset *********************/
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*********************grid og baggrund*****************/
+body {
+  background-color: #f7f5ef;
+}
+.grid-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+/***********top tekst**********/
+.text-top {
+  text-align: center;
+}
+.text-top img {
+  display: block;
+  margin: auto;
+  margin-top: 15px;
+}
+
+/**************tekst****************/
+
+.tekst {
+  background-color: #dce5d9;
+}
+
+.rules {
+  flex: 1.1;
+  color: #1f3d2f;
+}
+
+.logo {
+  max-height: 30px;
+  width: auto;
+}
+
+.rules__label {
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.rules__key {
+  display: flex;
+  border-top: 1.5px solid #1f3d2f;
+  border-bottom: 1px solid rgba(31, 61, 47, 0.25);
+}
+
+.rules__key-item {
+  flex: 1;
+  padding: 28px 24px 28px 0;
+}
+
+.rules__key-item--divider {
+  padding: 28px 0 28px 32px;
+  border-left: 1px solid rgba(31, 61, 47, 0.25);
+}
+
+.rules__key-item p {
+  margin: 12px 0 0;
+  line-height: 1.6;
+}
+
+.rules__number {
+  line-height: 1;
+}
