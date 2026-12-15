@@ -3,6 +3,7 @@
   margin: 0%;
   padding: 0%;
   box-sizing: border-box;
+  text-wrap: pretty;
 }
 
 img {
@@ -11,6 +12,39 @@ img {
   display: block;
 }
 
+/*********font************/
+h2 {
+  font-family: "playfair display";
+  font-weight: 300;
+  color: #126845;
+  margin: 0px;
+  font-size: 4rem;
+  font-weight: 500;
+  @media (width < 800px) {
+    font-size: 2rem;
+  }
+}
+p {
+  font-family: "nunito sans";
+  color: #126845;
+  @media (width < 800px) {
+    font-size: 0.8rem;
+  }
+}
+
+.rules__number {
+  font-family: "playfair display";
+  line-height: 1;
+  font-size: 1.4rem;
+  color: #126845;
+  @media (width < 800px) {
+    font-size: 1rem;
+  }
+}
+.menu {
+  font-family: "playfair display";
+  font-weight: 500;
+}
 /*********************grid og baggrund*****************/
 body {
   background-color: #f7f5ef;
@@ -18,11 +52,16 @@ body {
 .grid-1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  @media (width < 800px) {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
 }
 
 /***********top tekst**********/
 .text-top {
   text-align: center;
+  padding: 4%;
 }
 .text-top img {
   display: block;
@@ -31,30 +70,37 @@ body {
 }
 
 /**************tekst****************/
-
-.tekst {
-  background-color: #dce5d9;
-}
-
 .rules {
-  flex: 1.1;
-  color: #1f3d2f;
-}
+  background-color: #dce5d9;
+  margin: 5%;
+  border: 2px dotted #126845;
 
-.logo {
-  max-height: 30px;
-  width: auto;
+  @media (width > 800px) {
+    border: 4px dotted #126845;
+    align-self: center;
+  }
 }
 
 .rules__label {
-  margin-bottom: 24px;
+  margin-bottom: 5px;
   text-transform: uppercase;
+  font-family: "playfair display";
+  font-weight: 500;
+  color: #126845;
+  font-size: 1.8rem;
+  @media (width < 800px) {
+    font-size: 1.1rem;
+  }
 }
 
 .rules__key {
   display: flex;
-  border-top: 1.5px solid #1f3d2f;
+  border-top: 1.5px solid #126845;
   border-bottom: 1px solid rgba(31, 61, 47, 0.25);
+  margin: 2%;
+  margin-right: 5%;
+  line-height: 190%;
+  text-align: center;
 }
 
 .rules__key-item {
@@ -65,13 +111,4 @@ body {
 .rules__key-item--divider {
   padding: 28px 0 28px 32px;
   border-left: 1px solid rgba(31, 61, 47, 0.25);
-}
-
-.rules__key-item p {
-  margin: 12px 0 0;
-  line-height: 1.6;
-}
-
-.rules__number {
-  line-height: 1;
 }
