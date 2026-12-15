@@ -1,0 +1,665 @@
+/* =========================================
+   DESIGNVARIABLER
+========================================= */
+
+.menu-page {
+  /* FARVER */
+  --menu-background: #f7f6ef;
+  --menu-primary: #126845;
+  --menu-primary-dark: #19472f;
+  --menu-light-green: #dce5d9;
+  --menu-burger-background: #e2ecdf;
+  --menu-text: #41483e;
+  --menu-text-light: #61745f;
+  --menu-white: #ffffff;
+
+  /* EKSTRA FARVER */
+  --menu-eyebrow-color: #60806a;
+  --menu-navigation-text: #526b57;
+  --menu-navigation-hover: #1d5838;
+  --menu-line-color: #126845;
+  --menu-description-color: #55574f;
+  --menu-disclaimer-color: #65705f;
+  --menu-footer-text: #536d59;
+
+  /* SKRIFTTYPER */
+  --menu-font-heading: Georgia, "Times New Roman", serif;
+  --menu-font-body: Arial, Helvetica, sans-serif;
+
+  /* SKRIFTSTØRRELSER */
+  --menu-title-size: 27px;
+  --menu-main-title-size: 48px;
+  --menu-item-title-size: 14px;
+  --menu-body-size: 11px;
+  --menu-general-size: 13px;
+  --menu-booking-title-size: 19px;
+
+  /* AFSTANDE */
+  --menu-section-spacing: 25px;
+  --menu-item-spacing: 25px;
+  --menu-column-gap: 45px;
+  --menu-content-padding: 7%;
+  --menu-header-padding: 65px;
+  --menu-navigation-gap: 30px;
+
+  /* ANDRE VÆRDIER */
+  --menu-line-height: 1.55;
+  --menu-transition: 0.2s ease;
+
+  /* MOBIL */
+  --menu-mobile-title-size: 40px;
+  --menu-mobile-section-size: 25px;
+  --menu-mobile-item-spacing: 22px;
+  --menu-mobile-padding: 6%;
+}
+
+/* =========================================
+   GENERELT
+========================================= */
+
+.menu-page {
+  margin: 0;
+  padding: 0;
+  background-color: var(--menu-background);
+  color: var(--menu-text);
+  font-family: var(--menu-font-body);
+  font-size: var(--menu-general-size);
+}
+
+.menu-page * {
+  box-sizing: border-box;
+}
+
+.menu-page img {
+  display: block;
+  max-width: 100%;
+}
+
+.menu-page a {
+  color: inherit;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.menu-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--menu-header-padding) var(--menu-content-padding) 55px;
+}
+
+.menu-header__intro {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.menu-header__text {
+  padding-left: 15px;
+}
+
+.menu-eyebrow {
+  color: var(--menu-eyebrow-color);
+  font-size: var(--menu-body-size);
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.menu-main-title {
+  font-family: var(--menu-font-heading);
+  font-size: var(--menu-main-title-size);
+  font-weight: normal;
+  color: var(--menu-primary);
+  margin: 0;
+}
+
+.menu-header__image {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.menu-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--menu-navigation-gap);
+
+  padding: 19px 5%;
+  background-color: var(--menu-light-green);
+}
+
+.menu-navigation a {
+  font-size: var(--menu-body-size);
+  color: var(--menu-navigation-text);
+  text-decoration: none;
+  transition: color var(--menu-transition);
+}
+
+.menu-navigation a:hover {
+  color: var(--menu-navigation-hover);
+}
+
+/* =========================================
+   MENUENS HOVEDINDHOLD
+========================================= */
+
+.menu-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px var(--menu-content-padding);
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 55px;
+  row-gap: var(--menu-section-spacing);
+}
+
+/* Sektioner der fylder hele bredden */
+
+#morgenmad,
+#classics,
+#burgere,
+#smorrebrod,
+#julespecialitet,
+.menu-disclaimer,
+.menu-booking {
+  grid-column: 1 / -1;
+}
+
+/* =========================================
+   KATEGORIERNES OVERSKRIFTER
+========================================= */
+
+.menu-section {
+  min-width: 0;
+  padding: 20px 0;
+  scroll-margin-top: 20px;
+}
+
+.menu-section__title {
+  font-family: var(--menu-font-heading);
+  font-size: var(--menu-title-size);
+  font-weight: normal;
+  color: var(--menu-primary);
+  margin: 0 0 20px;
+}
+
+.menu-section__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 20px;
+}
+
+.menu-section__heading .menu-section__title {
+  margin-bottom: 0;
+}
+
+.menu-section__time {
+  font-size: var(--menu-body-size);
+  color: var(--menu-text-light);
+  margin: 0;
+}
+
+.menu-section__note {
+  font-size: var(--menu-body-size);
+  color: var(--menu-text-light);
+  margin: 12px 0 20px;
+}
+
+/* =========================================
+   RETTER OG PRISER
+========================================= */
+
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--menu-column-gap);
+  row-gap: var(--menu-item-spacing);
+}
+
+.menu-item {
+  min-width: 0;
+}
+
+.menu-item__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.menu-item__name {
+  font-family: var(--menu-font-heading);
+  font-size: var(--menu-item-title-size);
+  font-weight: normal;
+  color: var(--menu-primary);
+  margin: 0;
+}
+
+.menu-item__price {
+  font-size: var(--menu-body-size);
+  font-weight: normal;
+  color: var(--menu-primary);
+  white-space: nowrap;
+  text-align: right;
+}
+
+.menu-item__description {
+  font-size: var(--menu-body-size);
+  line-height: var(--menu-line-height);
+  color: var(--menu-description-color);
+  margin: 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #d6d8cf;
+}
+
+.menu-item--no-description .menu-item__top {
+  padding-bottom: 12px;
+  border-bottom: 1px solid #d6d8cf;
+}
+
+#snacks .menu-item__description {
+  margin-top: 7.1px;
+}
+
+/* =========================================
+   FORDELING AF RETTER I KOLONNER
+========================================= */
+
+/* Morgenmad, Classics og Burgere */
+
+#morgenmad .menu-items,
+#classics .menu-items,
+#burgere .menu-items {
+  grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column;
+}
+
+/* Smørrebrød */
+
+#smorrebrod .menu-items {
+  grid-template-rows: repeat(4, auto);
+  grid-auto-flow: column;
+}
+
+/* Mindre kategorier */
+
+#fisk .menu-items,
+#kod .menu-items,
+#pasta .menu-items,
+#caviar .menu-items,
+#toast .menu-items,
+#snacks .menu-items,
+#dessert .menu-items {
+  grid-template-columns: 1fr;
+  grid-auto-flow: row;
+}
+
+/* Caviar og Toast i højre kolonne */
+
+.menu-right-column {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* =========================================
+   BURGERE - LYSEGRØN BAGGRUND I FULD BREDDE
+========================================= */
+
+#burgere {
+  background-color: var(--menu-burger-background);
+  padding: 30px 35px;
+  margin: 5px -35px;
+  position: relative;
+  z-index: 1;
+}
+
+#burgere::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  background-color: var(--menu-burger-background);
+  z-index: -1;
+}
+
+#burgere .menu-section__title {
+  margin-bottom: 25px;
+}
+
+/* =========================================
+   JULESPECIALITET - BAGGRUND I FULD BREDDE
+========================================= */
+
+.menu-section--christmas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+
+  background-color: var(--menu-primary);
+  padding: 35px;
+  margin: 15px -35px;
+
+  position: relative;
+  z-index: 1;
+  color: var(--menu-white);
+}
+
+.menu-section--christmas::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  background-color: var(--menu-primary);
+  z-index: -1;
+}
+
+.menu-section--christmas .menu-section__title,
+.menu-section--christmas .menu-item__name,
+.menu-section--christmas .menu-item__price,
+.menu-section--christmas .menu-item__description {
+  color: var(--menu-white);
+}
+
+.menu-section--christmas .menu-section__title {
+  margin-bottom: 25px;
+}
+
+.menu-section--christmas .menu-items {
+  grid-template-columns: 1fr;
+  grid-auto-flow: row;
+  row-gap: 20px;
+}
+
+.menu-section__christmas-image {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+}
+
+/* =========================================
+   AFSLUTTENDE INFORMATION
+========================================= */
+
+.menu-disclaimer {
+  text-align: center;
+  font-size: var(--menu-body-size);
+  color: var(--menu-disclaimer-color);
+  margin: 10px 0;
+}
+
+/* =========================================
+   BOOKING
+========================================= */
+
+.menu-booking {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  background-color: var(--menu-light-green);
+  padding: 20px 30px;
+  margin: 0 0 15px;
+}
+
+.menu-booking h2 {
+  font-family: var(--menu-font-heading);
+  font-size: var(--menu-booking-title-size);
+  font-weight: normal;
+  color: var(--menu-primary);
+  margin: 0;
+}
+
+.menu-booking__button {
+  background-color: var(--menu-primary);
+  color: var(--menu-white) !important;
+  padding: 11px 28px;
+  font-size: var(--menu-body-size);
+  text-decoration: none;
+  transition: background-color var(--menu-transition);
+}
+
+.menu-booking__button:hover {
+  background-color: var(--menu-primary-dark);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.menu-footer {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  column-gap: 65px;
+  row-gap: 35px;
+
+  background-color: var(--menu-light-green);
+  padding: 45px 8% 25px;
+
+  color: var(--menu-footer-text);
+  font-family: var(--menu-font-body);
+  font-size: var(--menu-body-size);
+  line-height: 1.7;
+
+  border-top: 8px square var(--menu-primary);
+}
+
+/* Markisekant med firkanter */
+
+.menu-footer {
+  position: relative;
+}
+
+.menu-footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 12px;
+
+  background: repeating-linear-gradient(90deg, var(--menu-primary) 0 16px, var(--menu-white) 16px 32px);
+}
+
+/* LOGO OG SLOGAN */
+
+.menu-footer__brand {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.menu-footer__logo {
+  display: block;
+  width: 115px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.menu-footer__brand p {
+  margin: 0;
+}
+
+/* FOOTER-KOLONNER */
+
+.menu-footer__column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* INDHOLDSGRUPPER */
+
+.menu-footer__group p {
+  margin: 0;
+}
+
+/* OVERSKRIFTER */
+
+.menu-footer__heading {
+  font-family: var(--menu-font-body);
+  font-size: var(--menu-body-size);
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: var(--menu-footer-text);
+  margin: 0 0 10px;
+}
+
+/* LINKS */
+
+.menu-footer__group a {
+  display: block;
+  color: var(--menu-footer-text);
+  text-decoration: none;
+  transition: color var(--menu-transition);
+}
+
+.menu-footer__group a:hover {
+  color: var(--menu-primary);
+}
+
+/* NEDERSTE FOOTERTEKST */
+
+.menu-footer__bottom {
+  grid-column: 1 / -1;
+
+  border-top: 1px solid rgba(83, 109, 89, 0.25);
+
+  padding-top: 18px;
+  margin-top: 10px;
+}
+
+.menu-footer__bottom p {
+  margin: 0 0 5px;
+}
+
+.menu-footer__name {
+  font-family: var(--menu-font-heading);
+  font-size: 15px;
+  color: var(--menu-primary);
+}
+
+/* =========================================
+    MOBIL
+========================================= */
+
+@media (max-width: 550px) {
+  .menu-header {
+    padding: 30px var(--menu-mobile-padding);
+  }
+
+  .menu-header__intro {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-header__text {
+    padding-left: 0;
+  }
+
+  .menu-main-title {
+    font-size: var(--menu-mobile-title-size);
+  }
+
+  .menu-header__image {
+    height: 180px;
+  }
+
+  .menu-navigation {
+    justify-content: flex-start;
+    gap: 12px 18px;
+  }
+
+  .menu-navigation a {
+    font-size: 10px;
+  }
+
+  .menu-content {
+    display: block;
+    padding: 20px var(--menu-mobile-padding);
+  }
+
+  .menu-section {
+    padding: 25px 0;
+  }
+
+  .menu-section__title {
+    font-size: var(--menu-mobile-section-size);
+  }
+
+  .menu-items,
+  #morgenmad .menu-items,
+  #classics .menu-items,
+  #burgere .menu-items,
+  #smorrebrod .menu-items {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-auto-flow: row;
+    row-gap: var(--menu-mobile-item-spacing);
+  }
+
+  #burgere {
+    margin-left: -15px;
+    margin-right: -15px;
+    padding: 25px 15px;
+  }
+
+  .menu-section--christmas {
+    display: flex;
+    flex-direction: column;
+    margin: 20px -15px;
+    padding: 25px 20px;
+    gap: 25px;
+  }
+
+  .menu-section__christmas-image {
+    height: 230px;
+  }
+
+  .menu-booking {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  /* FOOTER PÅ MOBIL */
+
+  .menu-footer {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 25px;
+    row-gap: 25px;
+    padding: 35px var(--menu-mobile-padding) 20px;
+  }
+
+  .menu-footer__brand {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  .menu-footer__column {
+    grid-column: auto;
+  }
+
+  .menu-footer__bottom {
+    grid-column: 1 / -1;
+  }
+}
