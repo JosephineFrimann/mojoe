@@ -48,83 +48,13 @@ textarea {
   margin-right: auto;
 }
 
-/* ========================================
-   2. HEADER OG NAVIGATION
-======================================== */
-
-.header {
-  min-height: 50px;
-  padding: 10px 6.3%;
-  background: var(--sage);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 25px;
-}
-
-.logo {
-  color: var(--green);
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: 28px;
-  font-weight: 700;
-  letter-spacing: -1.7px;
-  line-height: 1;
-  display: inline-block;
-  transform: rotate(-9deg);
-}
-
-.navigation {
-  display: flex;
-  align-items: center;
-  gap: 29px;
-}
-
-.navigation a {
-  font-size: 9px;
-  color: var(--green-dark);
-  white-space: nowrap;
-}
-
-.navigation .active {
-  border-bottom: 1px solid #9aab9a;
-  padding-bottom: 7px;
-}
-
-.navigation .language span {
-  padding: 0 3px;
-  color: #78877b;
-}
-
-.navigation .book-button {
-  background: var(--green);
-  color: white;
-  padding: 10px 28px;
-  border-radius: 2px;
-  min-width: 96px;
-  text-align: center;
-}
-
-.navigation .book-button:hover,
-.submit-button:hover {
-  background: var(--green-dark);
-}
-
-.menu-toggle {
-  display: none;
-}
-
-/* ========================================
-   3. GRØNNE FIRKANTER
-======================================== */
-
+/*  3. GRØNNE FIRKANTER*/
 .stripe {
   height: 7px;
-  background: repeating-linear-gradient(90deg, var(--green) 0, var(--green) 7px, transparent 7px, transparent 14px);
+  background: repeating-linear-gradient(90deg, #184d00 0, #184d00 7px, transparent 7px, transparent 14px);
 }
 
-/* ========================================
-   4. VELKOMMEN TIL MOJOE
-======================================== */
+/* 4. VELKOMMEN TIL MOJOE */
 
 .welcome {
   display: grid;
@@ -290,7 +220,7 @@ textarea::placeholder {
 }
 
 .business-content h2 {
-  margin-bottom: 10px;
+  margin-bottom: 20px;
 }
 
 .business-content > p {
@@ -304,7 +234,7 @@ textarea::placeholder {
   margin-top: 15px;
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 13px;
 }
 
 .business-form input,
@@ -335,59 +265,6 @@ textarea::placeholder {
 
 .business-form .submit-button {
   align-self: flex-start;
-}
-
-/* ========================================
-   8. FOOTER
-======================================== */
-
-.footer {
-  background: var(--sage);
-  color: var(--green-dark);
-}
-
-.footer-content {
-  display: grid;
-  grid-template-columns: 1.4fr 1.3fr 1.2fr 0.9fr 0.9fr;
-  gap: 24px;
-  padding-top: 34px;
-  padding-bottom: 34px;
-}
-
-.footer-brand .logo {
-  font-size: 32px;
-  margin-bottom: 28px;
-}
-
-.footer-brand p {
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: 11px;
-}
-
-.footer-column h3 {
-  font-size: 7px;
-  font-weight: 600;
-  letter-spacing: 0.07em;
-  margin-bottom: 13px;
-}
-
-.footer-column p {
-  font-size: 9px;
-  line-height: 1.6;
-}
-
-.footer-column a:hover {
-  text-decoration: underline;
-}
-
-.footer-bottom {
-  border-top: 1px solid #aebdae;
-  padding-top: 13px;
-  padding-bottom: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 7px;
 }
 
 /* ========================================
@@ -460,23 +337,6 @@ textarea::placeholder {
     font-size: 42px;
   }
 
-  .hero-image {
-    width: 100%;
-    height: 100%;
-    min-width: 0;
-    background: transparent;
-    overflow: hidden;
-  }
-
-  .hero-image img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    object-position: center;
-    background: transparent;
-  }
-
   .contact-hours {
     grid-template-columns: 1fr;
     gap: 28px;
@@ -530,10 +390,6 @@ textarea::placeholder {
     height: 65px;
   }
 
-  .plant-illustration {
-    max-width: 250px;
-  }
-
   .footer-content {
     grid-template-columns: 1fr 1fr;
     gap: 28px 18px;
@@ -569,7 +425,7 @@ textarea::placeholder {
 .contact-info p,
 .business-content p {
   font-size: 1rem;
-  line-height: 1.7;
+  line-height: 1.3;
 }
 
 /* Åbningstider */
@@ -605,6 +461,7 @@ textarea::placeholder {
   }
 }
 
+/* ØVERSTE AFSNIT: VELKOMMEN TIL MOJOE */
 .welcome {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -617,99 +474,55 @@ textarea::placeholder {
   min-width: 0;
 }
 
+.hero-image {
+  width: 100%;
+}
+
 .hero-image img {
+  display: block;
+  width: 100%;
   max-width: 100%;
+  height: auto;
 }
 
-@media (max-width: 768px) {
-  .welcome {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-image {
-    width: 100%;
-    height: auto;
-  }
-
-  .hero-image img {
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-  }
-}
-
-.plant-illustration {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 0;
-  width: 100%;
-}
-
-/* Gør bladet større ved siden af virksomhedsaftaler */
-.business-section {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 30px;
-}
-
-.business-content {
-  min-width: 0;
-}
-
-@media (max-width: 768px) {
-  .business-section {
-    grid-template-columns: 1fr;
-  }
-
-  .plant-illustration img {
-    width: 100% !important;
-    max-width: 500px !important;
-  }
-}
-
-/* VIRKSOMHEDSAFTALER OG STORT BILLEDE */
-.business-section {
-  border-top: 1px solid #999e93;
-  padding-top: 43px;
-  padding-bottom: 39px;
-
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 3%;
-  align-items: center;
-}
-
-.business-content {
-  min-width: 0;
-}
-
+/* PLANTEBILLEDE VED VIRKSOMHEDSAFTALER */
 .plant-illustration {
   width: 100%;
+  max-width: 380px;
   min-width: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  justify-self: center;
 }
 
 .plant-illustration img {
   display: block;
   width: 100%;
-  max-width: 650px;
+  max-width: 380px;
   height: auto;
   object-fit: contain;
 }
 
-/* Mobil */
-@media (max-width: 650px) {
+/* MOBILVERSION */
+@media (max-width: 768px) {
+  .welcome {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
   .business-section {
     grid-template-columns: 1fr;
     gap: 25px;
   }
 
-  .plant-illustration img {
-    width: 100%;
+  .plant-illustration {
     max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .plant-illustration img {
+    max-width: 100%;
   }
 }
