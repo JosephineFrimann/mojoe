@@ -26,6 +26,7 @@ header {
   background-color: #126845;
   box-shadow: 0 12px 12px rgba(0, 0, 0, 0.1);
   z-index: 10;
+
   @media (width > 800px) {
     padding-inline: 4rem;
   }
@@ -64,6 +65,10 @@ nav {
   }
 }
 
+.menu a {
+  font-size: 1.2rem;
+}
+
 .menu {
   display: flex;
   list-style: none;
@@ -85,8 +90,8 @@ nav {
     text-decoration: none;
     transition: color 0.3s;
     text-align: end;
-    :hover {
-      color: #126845;
+    &:hover {
+      color: #ebc27e;
     }
   }
   @media (width < 800px) {
