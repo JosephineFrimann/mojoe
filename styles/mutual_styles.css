@@ -67,6 +67,8 @@ nav {
 
 .menu a {
   font-size: 1.2rem;
+  font-family: "playfair display";
+  font-weight: bold;
 }
 
 .menu {
