@@ -11,6 +11,17 @@
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@400;500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles/mg.css">
+    <link rel="stylesheet" href="styles/mutual_styles.css">
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
@@ -27,7 +38,7 @@
             <ul class="menu">
                 <li><a href="index.html">Forside</a></li>
                 <li><a href="menu.html">Menu</a></li>
-                <li><a href="drikkekort.html">Drikke og cocktails</a></li>
+                <li><a href="drikkekort.html">Drikkekort</a></li>
                 <li><a href="bookbord.html">Reservation</a></li>
                 <li><a href="om_os.html">Om os</a></li>
 
@@ -719,35 +730,57 @@
     </main>
 
     <div class="dash" aria-hidden="true"></div>
-    <footer>
-        <div class="foot">
-            <div>
-                <!------LOGO-------->
-                <p class="tag">Dit hjørne på Gothersgade.</p>
+    <footer class="menu-footer">
+
+        <div class="menu-footer__brand">
+            <img class="menu-footer__logo" src="./billeder/mojoelogo.webp" alt="Mojoe logo">
+            <p>Dit hjørne på Gothersgade.</p>
+        </div>
+
+        <div class="menu-footer__column">
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">KONTAKT</h3>
+                <p>
+                    <a href="tel:+4549900900">+45 49 90 09 00</a>
+                    <a href="mailto:info@gothersgade26.dk">
+                        info@gothersgade26.dk
+                    </a>
+                </p>
             </div>
-            <dl>
-                <div>
-                    <dt>Kontakt</dt>
-                    <dd>+45 49 90 09 00<br><a href="mailto:info@gothersgade26.dk">info@gothersgade26.dk</a></dd>
-                </div>
-                <div>
-                    <dt>Find os</dt>
-                    <dd>Gothersgade 26<br>1123 København K</dd>
-                </div>
-                <div>
-                    <dt>Følg med</dt>
-                    <dd><a href="#">Instagram</a><a href="#">Facebook</a></dd>
-                </div>
-                <div>
-                    <dt>Kig ind</dt>
-                    <dd><a href="#">Menu</a><a href="#">Drikkekort</a><a href="#">Book bord</a></dd>
-                </div>
-            </dl>
+
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">FØLG MED PÅ</h3>
+                <p>
+                    Instagram<br>
+                    Facebook
+                </p>
+            </div>
         </div>
-        <div class="bottom">
-            <span>Mojoe Kitchen &amp; Bar</span>
-            <span>Kaffe om dagen. Cocktails om aftenen.</span>
+
+        <div class="menu-footer__column">
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">FIND OS PÅ</h3>
+                <p>
+                    Gothersgade 26<br>
+                    1123 København K
+                </p>
+            </div>
+
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">KIG IND</h3>
+                <p>
+                    Menu<br>
+                    Drikkekort<br>
+                    Book bord
+                </p>
+            </div>
         </div>
+
+        <div class="menu-footer__bottom">
+            <p class="menu-footer__name">Mojoe Kitchen & Bar</p>
+            <p>Kaffe om dagen. Cocktails om aftenen.</p>
+        </div>
+
     </footer>
 
 </body>
