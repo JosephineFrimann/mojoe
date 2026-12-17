@@ -8,7 +8,7 @@
   --green-dark: #15583f;
   --sage: #dce7dc;
   --sage-light: #e7eee6;
-  --line: #c9cec4;
+  --line: #ebc27e;
   --text: #283b30;
 }
 
@@ -223,7 +223,7 @@ textarea::placeholder {
 ======================================== */
 
 .business-section {
-  border-top: 1px solid #999e93;
+  border-top: 1px solid #ebc27e;
   padding-top: 43px;
   padding-bottom: 39px;
   display: grid;
