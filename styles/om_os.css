@@ -8,7 +8,7 @@
   --green-dark: #15583f;
   --sage: #dce7dc;
   --sage-light: #e7eee6;
-  --line: #c9cec4;
+  --line: #ebc27e;
   --text: #283b30;
 }
 
@@ -42,16 +42,9 @@ textarea {
 }
 
 .container {
-  width: 88%;
-  max-width: 1180px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/*  3. GRØNNE FIRKANTER*/
-.stripe {
-  height: 7px;
-  background: repeating-linear-gradient(90deg, #184d00 0, #184d00 7px, transparent 7px, transparent 14px);
+  width: auto;
+  max-width: none;
+  margin-inline: 4rem;
 }
 
 /* 4. VELKOMMEN TIL MOJOE */
@@ -66,25 +59,30 @@ textarea {
 }
 
 .welcome-text h1 {
-  font-size: clamp(3.5rem, 5vw, 4.5rem);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 4rem;
   line-height: 1.08;
-  font-weight: 400;
+  font-weight: 700;
 }
 
 .eyebrow {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 18px;
+  gap: 8px;
   color: var(--green);
   font-size: 12px;
   letter-spacing: 0.06em;
   margin-bottom: 12px;
+  width: 100%;
 }
 
 .eyebrow-line {
+  display: block;
+  width: 100%;
   height: 1px;
-  background: var(--line);
-  flex: 1;
+  background-color: var(--line);
+  flex: none;
 }
 
 h1,
@@ -100,6 +98,17 @@ h1 {
   letter-spacing: -0.5px;
 }
 
+.hero-image {
+  width: 100%;
+  max-width: 550px; /* Juster størrelsen her */
+  justify-self: end;
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 /* ========================================
    5. KONTAKT OG ÅBNINGSTIDER
 ======================================== */
@@ -111,10 +120,8 @@ h1 {
   padding-bottom: 56px;
 }
 
-h2 {
-  font-size: 24px;
-  line-height: 1.2;
-  margin-bottom: 14px;
+.contact-info h2 {
+  margin-bottom: 12px;
 }
 
 .contact-info p {
@@ -133,7 +140,7 @@ h2 {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  border-bottom: 1px solid #d0d2c9;
+  border-bottom: 1px solid var(--line);
   padding: 6px 0;
   font-size: 9px;
 }
@@ -145,12 +152,24 @@ h2 {
 /* ========================================
    6. KONTAKTFORMULAR
 ======================================== */
-
+.form-heading {
+  margin-bottom: 10px;
+  text-align: left;
+  margin-left: 4rem;
+}
 .contact-form-section {
-  background: var(--sage-light);
-  border-radius: 9px;
-  padding: 16px 3.8%;
-  margin-bottom: 40px;
+  background-color: #dce7dc;
+  border-radius: 16px;
+  padding: 30px 40px 20px;
+  box-sizing: border-box;
+  margin-bottom: 80px;
+}
+.contact-logo {
+  display: block;
+  width: 190px;
+  height: auto;
+  margin: 0 auto 55px;
+  object-fit: contain;
 }
 
 .form-top {
@@ -197,6 +216,16 @@ textarea::placeholder {
   padding: 7px 16px;
   font-size: 13px;
   cursor: pointer;
+
+  transition: all 0.3s ease;
+  font-family: "playfair display";
+  font-weight: bold;
+}
+
+.submit-button:hover {
+  transform: translateY(-5px);
+  opacity: 0.8;
+  background-color: #ebc27e;
 }
 
 .form-status {
@@ -210,7 +239,7 @@ textarea::placeholder {
 ======================================== */
 
 .business-section {
-  border-top: 1px solid #999e93;
+  border-top: 1px solid var(--line);
   padding-top: 43px;
   padding-bottom: 39px;
   display: grid;
@@ -231,7 +260,7 @@ textarea::placeholder {
 }
 
 .business-form {
-  margin-top: 15px;
+  margin-top: 25px;
   display: flex;
   flex-direction: column;
   gap: 13px;
@@ -317,11 +346,6 @@ textarea::placeholder {
     padding-bottom: 12px;
   }
 
-  .navigation .book-button {
-    margin-top: 10px;
-    padding: 12px;
-  }
-
   .welcome {
     grid-template-columns: 1fr;
     gap: 25px;
@@ -390,139 +414,178 @@ textarea::placeholder {
     height: 65px;
   }
 
-  .footer-content {
-    grid-template-columns: 1fr 1fr;
-    gap: 28px 18px;
-    padding-top: 30px;
-    padding-bottom: 30px;
-  }
-
-  .footer-brand {
-    grid-column: 1 / -1;
-  }
-
-  .footer-brand .logo {
-    margin-bottom: 15px;
-  }
-
-  .footer-column h3 {
-    font-size: 9px;
-  }
-
-  .footer-column p {
-    font-size: 10px;
-  }
-
-  .footer-bottom {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 8px;
-    font-size: 9px;
-  }
-}
-
-/* Almindelig tekst under overskrifterne */
-.contact-info p,
-.business-content p {
-  font-size: 1rem;
-  line-height: 1.3;
-}
-
-/* Åbningstider */
-.hours-row {
-  font-size: 0.95rem;
-  line-height: 1.6;
-  padding: 10px 0;
-}
-
-/* Formularfelter */
-.contact-form-section input,
-.contact-form-section textarea,
-.business-form input,
-.business-form textarea {
-  font-size: 0.95rem;
-}
-
-/* Mobil */
-@media (max-width: 768px) {
-  .welcome-text h1 {
-    font-size: clamp(2.8rem, 9vw, 3.5rem);
-  }
-
-  .contact-info h2,
-  .opening-hours h2,
-  .business-content h2 {
-    font-size: 1.8rem;
-  }
-
+  /* Almindelig tekst under overskrifterne */
   .contact-info p,
   .business-content p {
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+
+  /* Åbningstider */
+  .hours-row {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    padding: 10px 0;
+  }
+
+  /* Formularfelter */
+  .contact-form-section input,
+  .contact-form-section textarea,
+  .business-form input,
+  .business-form textarea {
     font-size: 0.95rem;
   }
-}
 
-/* ØVERSTE AFSNIT: VELKOMMEN TIL MOJOE */
-.welcome {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 40px;
-  align-items: start;
-}
+  /* Mobil */
+  @media (max-width: 768px) {
+    .welcome-text h1 {
+      font-size: clamp(2.8rem, 9vw, 3.5rem);
+    }
 
-.welcome-text,
-.hero-image {
-  min-width: 0;
-}
+    .contact-info p,
+    .business-content p {
+      font-size: 0.95rem;
+    }
+  }
 
-.hero-image {
-  width: 100%;
-}
-
-.hero-image img {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-}
-
-/* PLANTEBILLEDE VED VIRKSOMHEDSAFTALER */
-.plant-illustration {
-  width: 100%;
-  max-width: 380px;
-  min-width: 0;
-  justify-self: center;
-}
-
-.plant-illustration img {
-  display: block;
-  width: 100%;
-  max-width: 380px;
-  height: auto;
-  object-fit: contain;
-}
-
-/* MOBILVERSION */
-@media (max-width: 768px) {
+  /* ØVERSTE AFSNIT: VELKOMMEN TIL MOJOE */
   .welcome {
-    grid-template-columns: 1fr;
-    gap: 25px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
   }
 
+  .welcome-text,
   .hero-image {
+    min-width: 0;
+  }
+
+  .hero-image img {
+    display: block;
     width: 100%;
+    max-width: 100%;
+    height: auto;
   }
 
-  .business-section {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
-
+  /* PLANTEBILLEDE VED VIRKSOMHEDSAFTALER */
   .plant-illustration {
-    max-width: 450px;
-    margin: 0 auto;
+    width: 100%;
+    max-width: 380px;
+    min-width: 0;
+    justify-self: center;
   }
 
   .plant-illustration img {
-    max-width: 100%;
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  /* MOBILVERSION */
+  @media (max-width: 768px) {
+    .welcome {
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+
+    .hero-image {
+      width: 100%;
+    }
+
+    .business-section {
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+
+    .plant-illustration {
+      max-width: 450px;
+      margin: 0 auto;
+    }
+
+    .plant-illustration img {
+      max-width: 100%;
+    }
+  }
+
+  @media (min-width: 800px) {
+    main {
+      width: 100%;
+      margin-inline: 0;
+    }
+  }
+
+  /*** Overskriften ****/
+
+  .welcome {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 40px;
+    align-items: stretch;
+  }
+
+  .welcome-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .welcome-text h1 {
+    text-align: center;
+  }
+
+  .welcome-text h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+  }
+
+  /* Alle h2-overskrifter */
+  h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    font-weight: 400;
+  }
+
+  /* Alle h2-overskrifter på desktop */
+  h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.2rem;
+  }
+
+  /* Alle h2-overskrifter på mobil */
+  @media (max-width: 768px) {
+    h2,
+    .contact-info h2,
+    .opening-hours h2,
+    .business-content h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 0.8rem;
+    }
+  }
+
+  /* OM OS-teksten */
+  .eyebrow span:first-child {
+    font-family: "Playfair Display", Georgia, serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    font-weight: 400;
+  }
+
+  /* OM OS på mobil */
+  @media (max-width: 768px) {
+    .eyebrow span:first-child {
+      font-size: 0.8rem;
+    }
+  }
+
+  p {
+    font-family: "Nunito Sans";
   }
 }
