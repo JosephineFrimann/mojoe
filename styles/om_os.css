@@ -8,7 +8,7 @@
   --green-dark: #15583f;
   --sage: #dce7dc;
   --sage-light: #e7eee6;
-  --line: #c9cec4;
+  --line: #ebc27e;
   --text: #283b30;
 }
 
@@ -68,7 +68,10 @@ textarea {
 .welcome-text h1 {
   font-size: clamp(3.5rem, 5vw, 4.5rem);
   line-height: 1.08;
-  font-weight: 400;
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 800;
+  text-align: center;
+  place-self: center;
 }
 
 .eyebrow {
@@ -79,6 +82,8 @@ textarea {
   font-size: 12px;
   letter-spacing: 0.06em;
   margin-bottom: 12px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
 }
 
 .eyebrow-line {
@@ -115,6 +120,8 @@ h2 {
   font-size: 24px;
   line-height: 1.2;
   margin-bottom: 14px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
 }
 
 .contact-info p {
@@ -145,6 +152,12 @@ h2 {
 /* ========================================
    6. KONTAKTFORMULAR
 ======================================== */
+
+.form-heading {
+  width: 80%;
+  margin: 0 auto 4px auto;
+  text-align: left;
+}
 
 .contact-form-section {
   background: var(--sage-light);
@@ -210,7 +223,7 @@ textarea::placeholder {
 ======================================== */
 
 .business-section {
-  border-top: 1px solid #999e93;
+  border-top: 1px solid #ebc27e;
   padding-top: 43px;
   padding-bottom: 39px;
   display: grid;
@@ -324,17 +337,19 @@ textarea::placeholder {
 
   .welcome {
     grid-template-columns: 1fr;
-    gap: 25px;
     padding-top: 20px;
     padding-bottom: 40px;
   }
 
   .welcome-text {
     padding-top: 10px;
+    font-family: "Playfair Display", Georgia, serif;
   }
 
   h1 {
     font-size: 42px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 400;
   }
 
   .contact-hours {
@@ -345,6 +360,8 @@ textarea::placeholder {
 
   h2 {
     font-size: 27px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-style: italic;
   }
 
   .contact-info p,
@@ -465,8 +482,8 @@ textarea::placeholder {
 .welcome {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 40px;
-  align-items: start;
+  align-items: center;
+  gap: 100px;
 }
 
 .welcome-text,
@@ -515,6 +532,7 @@ textarea::placeholder {
   .business-section {
     grid-template-columns: 1fr;
     gap: 25px;
+    border-bottom: 1px solid #ebc27e;
   }
 
   .plant-illustration {
