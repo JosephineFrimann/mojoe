@@ -153,6 +153,12 @@ h2 {
    6. KONTAKTFORMULAR
 ======================================== */
 
+.form-heading {
+  width: 80%;
+  margin: 0 auto 4px auto;
+  text-align: left;
+}
+
 .contact-form-section {
   background: var(--sage-light);
   border-radius: 9px;
@@ -526,6 +532,7 @@ textarea::placeholder {
   .business-section {
     grid-template-columns: 1fr;
     gap: 25px;
+    border-bottom: 1px solid #ebc27e;
   }
 
   .plant-illustration {
