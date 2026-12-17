@@ -3,15 +3,785 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
- 
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Drikkekort – Mojoe Kitchen &amp; Bar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/mg.css">
+    <link rel="stylesheet" href="styles/mutual_styles.css">
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
-    <h1>Tesla</h1>
 
+    <header class="menu-header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/Mojoe-logo på ternet baggrund (1).webp" alt="Logo">
+            </a>
+
+        </div>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Forside</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="drikkekort.html">Drikkekort</a></li>
+                <li><a href="bookbord.html">Reservation</a></li>
+                <li><a href="om_os.html">Om os</a></li>
+
+            </ul>
+            <button class="burger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+
+        </nav>
+
+    </header>
+    <div class="dash" aria-hidden="true"></div>
+
+    <main>
+        <!-- Hero -->
+        <div class="hero">
+            <div>
+                <p class="eyebrow">Mojoe Kitchen &amp; Bar</p>
+                <h1>Drikkekort</h1>
+            </div>
+            <div class="hero-img">
+                <div class="a">
+                    <img src="./img/kaffem.webp" alt="kaffe">
+
+                </div>
+                <div class="b">
+                    <img src="./img/drink.webp" alt="drink">
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="subnav" aria-label="Kategorier">
+            <ul>
+                <li><a href="#kaffe">Økologisk kaffe</a></li>
+                <li><a href="#varme">Varme drikke</a></li>
+                <li><a href="#kombucha">Kombucha, lemonade &amp; soft drinks</a></li>
+                <li><a href="#cocktails">Cocktails &amp; Spritz</a></li>
+                <li><a href="#oel">Øl</a></li>
+                <li><a href="#vin">Vin</a></li>
+                <li><a href="#cocktails">Signatur cocktails</a></li>
+                <li><a href="#classic">Classic cocktails</a></li>
+                <li><a href="#shots">Shots</a></li>
+                <li><a href="#spritz">Spritz</a></li>
+                <li><a href="#gin">Gin menu</a></li>
+                <li><a href="#hendricks">Hendricks menu</a></li>
+            </ul>
+        </nav>
+
+        <!-- Økologisk kaffe -->
+        <section id="kaffe">
+            <h2>Økologisk kaffe</h2>
+            <div class="grid">
+                <ul>
+                    <li class="item">
+                        <div class="row"><span class="name">Espresso</span><span class="price">34,- / 36,-</span></div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Cortado</span><span class="price">38,- / 42,-</span></div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Espresso Macchiato</span><span class="price">38,- /
+                                42,-</span></div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Americano</span><span class="price">39,-</span></div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Cappuccino</span><span class="price">49,-</span></div>
+                    </li>
+                </ul>
+                <ul>
+                    <li class="item">
+                        <div class="row"><span class="name">Caffe Latte</span><span class="price">49,- / 54,-</span>
+                        </div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Latte Macchiato</span><span class="price">49,- / 54,-</span>
+                        </div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Café Au Lait</span><span class="price">49,-</span></div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Flat White</span><span class="price">49,-</span></div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Islatte</span><span class="price">49,-</span></div>
+                        <p class="desc">Vælg mellem: Vanilje • Mandel • Hasselnød • Karamel • Irish Cream • Saltet
+                            Karamel • Sukkerfri saltkaramel + 5,-</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Varme drikke -->
+        <section id="varme">
+            <h2>Varme drikke</h2>
+            <div class="grid">
+                <ul>
+                    <li class="item">
+                        <div class="row"><span class="name">Chai Latte</span><span class="price">58,-</span></div>
+                        <p class="desc">Vælg mellem: Tiger spice • Orca spice sukkerfri</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">A.C. Perch's Thé</span><span class="price">48,-</span></div>
+                        <p class="desc">Grøn: Ingefær/Citron • Mandarin • Grøn Jasmin • Rabarbar</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Flavoured Latte</span><span class="price">49,-</span></div>
+                        <p class="desc">Vælg mellem: Vanilje • Mandel • Hasselnød • Karamel • Irish Cream • Saltet
+                            Karamel • Sukkerfri saltkaramel + 5,-</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Matcha Latte</span><span class="price">58,-</span></div>
+                        <p class="desc">Martiny's Økologiske Matcha</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Iced Matcha Latte</span><span class="price">58,-</span>
+                        </div>
+                        <p class="desc">Martiny's Økologiske Matcha</p>
+                    </li>
+                </ul>
+                <ul>
+                    <li class="item">
+                        <div class="row"><span class="name">Caffè Mocha</span><span class="price">58,-</span></div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Varm Chokolade</span><span class="price">54,-</span></div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Irish Coffee</span><span class="price">110,-</span></div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Lumumba</span><span class="price">110,-</span></div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Kombucha, Lemonade & Soft drinks -->
+        <section id="kombucha" class="tint">
+            <h2>Kombucha, Lemonade &amp; Soft drinks</h2>
+            <div class="grid">
+                <ul>
+                    <li class="item">
+                        <div class="row"><span class="name">Kombucha, Folk, Organic and Danish</span><span
+                                class="price">65,-</span></div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Hjemmelavet Iste</span><span class="price">58,-</span></div>
+                        <p class="desc">Iste med Earl grey, China green, frisk citron og vanilje</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Hjemmelavet Lemonade</span><span class="price">58,-</span>
+                        </div>
+                        <p class="desc">Passionsfrugt, økologisk hyldeblomstsaft, frisk lime og danskvand</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Cola, Cola Zero, Sprite, Fanta, Lemon</span><span
+                                class="price">58,-</span></div>
+                        <p class="desc">40 cl</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Danskvand</span><span class="price">48,-</span></div>
+                        <p class="desc">40 cl</p>
+                    </li>
+                </ul>
+                <ul>
+                    <li class="item">
+                        <div class="row"><span class="name">Kildevand</span><span class="price">39,-</span></div>
+                        <p class="desc">Bornholms Kildevand 33 cl</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Appelsinjuice</span><span class="price">39,-</span></div>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Økologisk ingefærshot</span><span class="price">35,-</span>
+                        </div>
+                        <p class="desc">Ingefær, citron og æble</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Adelhardt, Økologisk saft</span><span
+                                class="price">45,-</span></div>
+                        <p class="desc">Vælg mellem: Hyldeblomst • Æblemost • Rabarber • Hindbær</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Mojoe's Økologiske Hindbærbrus</span><span
+                                class="price">55,-</span></div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Øl -->
+        <section id="oel">
+            <h2>Øl</h2>
+            <div class="grid">
+                <ul>
+                    <li class="item">
+                        <div class="row"><span class="name">Carlsberg</span><span class="price">62,- / 248,-</span>
+                        </div>
+                        <p class="desc">4,6% – 40/160 cl.</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Tuborg Classic</span><span class="price">64,- / 256,-</span>
+                        </div>
+                        <p class="desc">4,6% – 40/160 cl.</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Carlsberg Nordlys</span><span class="price">62,- /
+                                248,-</span></div>
+                        <p class="desc">2,5% – 40/160 cl.</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Kronenbourg Blanc</span><span class="price">68,- /
+                                225,-</span></div>
+                        <p class="desc">5,0% – 50/160 cl.</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Erdinger Weissbier</span><span class="price">65,-</span>
+                        </div>
+                        <p class="desc">5,3% - 50 cl flaske</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Mikkeller Windy Hill Hazy IPA</span><span class="price">68,-
+                                / 270,-</span></div>
+                        <p class="desc">7,0% - 40/160 cl.</p>
+                    </li>
+                </ul>
+                <ul>
+                    <li class="item">
+                        <div class="row"><span class="name">Guinness Stout</span><span class="price">75,-</span></div>
+                        <p class="desc">4,2% - 56 cl.</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Grimbergen Double Ambrée</span><span class="price">68,- /
+                                270,-</span></div>
+                        <p class="desc">6,5% - 40/160 cl</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Jacobsen Juicy IPA</span><span class="price">68,- /
+                                270,-</span></div>
+                        <p class="desc">4,8% - 40/160 cl</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Mojoe's "Snydepils"</span><span class="price">58,-</span>
+                        </div>
+                        <p class="desc">0,5% – 33 cl</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Herslev Økologisk Kastanje Brown Ale</span><span
+                                class="price">65,-</span></div>
+                        <p class="desc">5,6% - 33 cl</p>
+                    </li>
+                    <li class="item">
+                        <div class="row"><span class="name">Magners Irsk Æblecider</span><span class="price">70,-</span>
+                        </div>
+                        <p class="desc">4,5% - 56,8 cl.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Vin + Spritz -->
+        <section id="vin" class="compact section-tight">
+            <h2>Vin</h2>
+            <div class="grid">
+                <div class="stack">
+                    <div>
+                        <h3>Champagne / Mousserende vin</h3>
+                        <ul>
+                            <li class="item">
+                                <div class="row"><span class="name">Prosecco DOC</span><span class="price">85,- /
+                                        345,-</span></div>
+                                <p class="desc">Provertbio, Bio – Trentino, Italien</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Moët &amp; Chandon</span><span class="price">125,- /
+                                        695,-</span></div>
+                                <p class="desc">Champagne, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Veuve Clicquot Rosé</span><span
+                                        class="price">895,-</span></div>
+                                <p class="desc">Champagne, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Dom Perignon 2017</span><span
+                                        class="price">2.700,-</span></div>
+                                <p class="desc">Champagne, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Veuve Clicquot La Grande Dame</span><span
+                                        class="price">2.995,-</span></div>
+                                <p class="desc">Champagne, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Krug Grande Cuvée</span><span
+                                        class="price">3.500,-</span></div>
+                                <p class="desc">Champagne, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Krug Grande Cuvée Rosé</span><span
+                                        class="price">5.300,-</span></div>
+                                <p class="desc">Champagne, Frankrig</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Rød</h3>
+                        <ul>
+                            <li class="item">
+                                <div class="row"><span class="name">Montepuliciano – Rimbaldi</span><span
+                                        class="price">85,- / 345,-</span></div>
+                                <p class="desc">Abruzzo DOC, Italien</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Pinot Nero – Soligo</span><span class="price">95,- /
+                                        375,-</span></div>
+                                <p class="desc">Veneto, Italien</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Nebbiolo - Avamposti</span><span class="price">98,-
+                                        / 395,-</span></div>
+                                <p class="desc">Piemonte, Italien</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Barbera d'Alba - M. Abbona</span><span
+                                        class="price">115,- / 525,-</span></div>
+                                <p class="desc">Piemonte, Italien</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Bourgogne Rouge – Moulin Aux M.</span><span
+                                        class="price">595,-</span></div>
+                                <p class="desc">Bourgogne, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Châteauneuf-du-Pape – Château j.d.b</span><span
+                                        class="price">745,-</span></div>
+                                <p class="desc">Rhône, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">PSI - Peter Sisseck</span><span
+                                        class="price">795,-</span></div>
+                                <p class="desc">Ribera del Douro, Spanien</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Gevrey-Chambertin – Louis Jadot</span><span
+                                        class="price">825,-</span></div>
+                                <p class="desc">Bourgogne, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Brunello - Casanova di Neri, 2018</span><span
+                                        class="price">1.395,-</span></div>
+                                <p class="desc">Toscana, Italien</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Barolo - Briccolina 2018</span><span
+                                        class="price">2.495,-</span></div>
+                                <p class="desc">Piemonte, Italien</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Tignanello – Marchesi Antinori, 2022</span><span
+                                        class="price">3.150,-</span></div>
+                                <p class="desc">Toscana, Italien</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Sassicaia – Tenuta San Guido, 2020</span><span
+                                        class="price">4.895,-</span></div>
+                                <p class="desc">Toscana, Italien</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="stack">
+                    <div>
+                        <h3>Hvid</h3>
+                        <ul>
+                            <li class="item">
+                                <div class="row"><span class="name">Colombard – A. Temps</span><span class="price">85,-
+                                        / 345,-</span></div>
+                                <p class="desc">Côte de Gascogne, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Riesling – Dachs</span><span class="price">89,- /
+                                        365,-</span></div>
+                                <p class="desc">Pfalz, Tyskland</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Chardonnay – Maison B.</span><span
+                                        class="price">95,- / 395,-</span></div>
+                                <p class="desc">Pays d'Oc, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Sancerre – Jean Pabiot</span><span
+                                        class="price">115,- / 525,-</span></div>
+                                <p class="desc">Loire, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Sauvignon Blanc – Clos Henri</span><span
+                                        class="price">545,-</span></div>
+                                <p class="desc">Marlb., New Zealand</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Chablis 1 Crù – Domaine de l'Enclos</span><span
+                                        class="price">745,-</span></div>
+                                <p class="desc">Bourgogne, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Chassagne-Montrachet – Louis Jadot</span><span
+                                        class="price">995,-</span></div>
+                                <p class="desc">Bourgogne, Frankrig</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Rosé &amp; Orange</h3>
+                        <ul>
+                            <li class="item">
+                                <div class="row"><span class="name">Tebaldo Rosato</span><span class="price">85,- /
+                                        345,-</span></div>
+                                <p class="desc">Puglia, Italien</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">AIX – Saint AIX</span><span class="price">98,- /
+                                        450,-</span></div>
+                                <p class="desc">Provence, Frankrig</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">AIX</span><span class="price">895,- / 1750,- /
+                                        3500,- / 8650,-</span></div>
+                                <p class="desc">1,5L - 3L - 6L - 15L</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Macération (orange)</span><span
+                                        class="price">475,-</span></div>
+                                <p class="desc">Charles Frey – Alsace, Frankrig (Orange)</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="spritz">
+                        <h3>Spritz</h3>
+                        <ul>
+                            <li class="item">
+                                <div class="row"><span class="name">Aperol Spritz</span><span class="price">99,-</span>
+                                </div>
+                                <p class="desc">Aperol - Prosecco - Secret Twist</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Canonita Spritz</span><span
+                                        class="price">99,-</span></div>
+                                <p class="desc">Canonita - Le Tribute Tonic</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Hugo Spritz</span><span class="price">99,-</span>
+                                </div>
+                                <p class="desc">Elderflower Liqueur - Prosecco</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Kombucha Spritz ALC. FREE</span><span
+                                        class="price">99,-</span></div>
+                                <p class="desc">Folk Kombucha - Lions Mane</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Sarti Spritz</span><span class="price">99,-</span>
+                                </div>
+                                <p class="desc">Sarti - Prosecco</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Limoncello Spritz</span><span
+                                        class="price">99,-</span></div>
+                                <p class="desc">Limoncello, Villa Massa - Prosecco</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Italicus Spritz</span><span
+                                        class="price">99,-</span></div>
+                                <p class="desc">Italicus - Prosecco</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cocktails -->
+        <section id="cocktails" class="compact section-tight">
+            <h2>Cocktails</h2>
+            <div class="grid">
+                <div class="stack">
+                    <div>
+                        <h3>Signatur Cocktails</h3>
+                        <ul>
+                            <li class="item">
+                                <div class="row"><span class="name">Midori Sour</span><span class="price">110,-</span>
+                                </div>
+                                <p class="desc">Melon liqueur - Vodka - Lime - Orange</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Strawberry Blush</span><span
+                                        class="price">110,-</span></div>
+                                <p class="desc">Gin - Strawberry - Jasmine Tea - Vanilla</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Champagne Passion</span><span class="price">99,- /
+                                        345,-</span></div>
+                                <p class="desc">Vodka - Passion fruit purée - Lime - Secret twist</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Mango Express</span><span class="price">99,- /
+                                        345,-</span></div>
+                                <p class="desc">Gin - Cranberry - Mango - Lime</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Peach Picante</span><span class="price">110,-</span>
+                                </div>
+                                <p class="desc">Tequila - Peach purée - Chilli - Lime</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Limoncello Cheesecake</span><span
+                                        class="price">110,-</span></div>
+                                <p class="desc">Limoncello Villa Massa - Vodka - Cream - Vanilla</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="gin">
+                        <h3>Gin Menu <small>(Dobbelt 4 cl)</small></h3>
+                        <ul>
+                            <li class="item">
+                                <div class="row"><span class="name">Harlegin 37,5%</span><span class="price">99,-</span>
+                                </div>
+                                <p class="desc">37.5% - Le Tribute Tonic - Lime</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Portofino Gin</span><span class="price">110,-</span>
+                                </div>
+                                <p class="desc">43% - Le Tribute Tonic - Lemon</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Tanqueray Ten</span><span class="price">120,-</span>
+                                </div>
+                                <p class="desc">47.3% - Le Tribute Tonic - Grapefruit</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Le Tribute</span><span class="price">120,-</span>
+                                </div>
+                                <p class="desc">43% - Le Tribute Tonic - Grapefruit</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Silent Pool</span><span class="price">120,-</span>
+                                </div>
+                                <p class="desc">43% - Le Tribute Tonic - Silent Pool Bergamote</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Tanqueray 0.0%</span><span
+                                        class="price">100,-</span></div>
+                                <p class="desc">0.0% - Le Tribute Tonic - Lemon Peel</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="hendricks">
+                        <h3>Hendricks Menu <small>(Dobbelt 4 cl)</small></h3>
+                        <ul>
+                            <li class="item">
+                                <div class="row"><span class="name">Hendricks</span><span class="price">110,-</span>
+                                </div>
+                                <p class="desc">41% - Le Tribute Tonic - Cucumber</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Another</span><span class="price">110,-</span></div>
+                                <p class="desc">41.4% - Le Tribute Tonic - Orange &amp; Cucumber</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="stack">
+                    <div id="classic">
+                        <h3>Classic Cocktails</h3>
+                        <ul>
+                            <li class="item">
+                                <div class="row"><span class="name">Dark 'n' Stormy</span><span class="price">99,- /
+                                        345,-</span></div>
+                                <p class="desc">Goslings Rum - Gingerbeer - Lime</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Gin Hass</span><span class="price">99,- /
+                                        345,-</span></div>
+                                <p class="desc">Gin - Mango syrup - Lemon soda</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Spicy Margarita</span><span
+                                        class="price">110,-</span></div>
+                                <p class="desc">Tequila - Cointreau - Lime - Jalapeños</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Espresso Martini</span><span
+                                        class="price">110,-</span></div>
+                                <p class="desc">Vodka - Fresh Espresso - Coffee liqueur</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Moscow Mule</span><span class="price">99,-</span>
+                                </div>
+                                <p class="desc">Vodka - Ginger - Lime</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Paloma</span><span class="price">98,-</span></div>
+                                <p class="desc">Tequila - Lime - Grapefruit Soda</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Pornstar Martini</span><span
+                                        class="price">110,-</span></div>
+                                <p class="desc">Vodka - Vanilla - Passionfruit - Lime</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Negroni</span><span class="price">125,-</span></div>
+                                <p class="desc">Le Tribute - Sweet Vermouth - Campari</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Old Fashioned</span><span class="price">125,-</span>
+                                </div>
+                                <p class="desc">Wild Turkey Bourbon - Sugar - Angostura</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Whiskey Sour</span><span class="price">125,-</span>
+                                </div>
+                                <p class="desc">Monkey Shoulder - Lime - Angostura</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Amaretto Sour</span><span class="price">110,-</span>
+                                </div>
+                                <p class="desc">Rum - Amaretto - Lime - Angostura</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Lemon Drop</span><span class="price">99,-</span>
+                                </div>
+                                <p class="desc">Vodka - Orange Liqueur - Lemon - Sugar</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="shots">
+                        <h3>Shots</h3>
+                        <ul>
+                            <li class="item">
+                                <div class="row"><span class="name">Villa Massa Limoncello</span><span
+                                        class="price">40,- / 65,-</span></div>
+                                <p class="desc">3 cl / 6 cl</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Sambuca</span><span class="price">40,- / 65,-</span>
+                                </div>
+                                <p class="desc">3 cl / 6 cl</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Fernet Branca / Fernet Menta</span><span
+                                        class="price">40,- / 65,-</span></div>
+                                <p class="desc">3 cl / 6 cl</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Tequila</span><span class="price">40,- / 65,-</span>
+                                </div>
+                                <p class="desc">3 cl / 6 cl</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Slippery Nipple</span><span class="price">40,- /
+                                        65,-</span></div>
+                                <p class="desc">3 cl / 6 cl</p>
+                            </li>
+                            <li class="item">
+                                <div class="row"><span class="name">Clase Azul Reposado</span><span
+                                        class="price">195,-</span></div>
+                                <p class="desc">4 cl</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <div class="cta">
+            <p>Skal vi gemme et bord til dig?</p>
+            <a class="btn" href="#">Book bord</a>
+        </div>
+    </main>
+
+    <div class="dash" aria-hidden="true"></div>
+    <footer class="menu-footer">
+
+        <div class="menu-footer__brand">
+            <img class="menu-footer__logo" src="./billeder/mojoelogo.webp" alt="Mojoe logo">
+            <p>Dit hjørne på Gothersgade.</p>
+        </div>
+
+        <div class="menu-footer__column">
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">KONTAKT</h3>
+                <p>
+                    <a href="tel:+4549900900">+45 49 90 09 00</a>
+                    <a href="mailto:info@gothersgade26.dk">
+                        info@gothersgade26.dk
+                    </a>
+                </p>
+            </div>
+
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">FØLG MED PÅ</h3>
+                <p>
+                    Instagram<br>
+                    Facebook
+                </p>
+            </div>
+        </div>
+
+        <div class="menu-footer__column">
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">FIND OS PÅ</h3>
+                <p>
+                    Gothersgade 26<br>
+                    1123 København K
+                </p>
+            </div>
+
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">KIG IND</h3>
+                <p>
+                    Menu<br>
+                    Drikkekort<br>
+                    Book bord
+                </p>
+            </div>
+        </div>
+
+        <div class="menu-footer__bottom">
+            <p class="menu-footer__name">Mojoe Kitchen & Bar</p>
+            <p>Kaffe om dagen. Cocktails om aftenen.</p>
+        </div>
+
+    </footer>
 
 </body>
 
