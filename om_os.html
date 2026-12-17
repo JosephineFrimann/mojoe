@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mojoe | Kontakt os</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/om_os.css">
+    <script src="javascript/login.js" defer></script>
+</head>
+
+<body>
+    <header class="menu-header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/Mojoe-logo på ternet baggrund (1).webp" alt="Logo">
+            </a>
+
+        </div>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Forside</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="drikkekort.html">Drikkekort</a></li>
+                <li><a href="book bord.html">Book bord</a></li>
+                <li><a href="om_os.html">Om os</a></li>
+
+            </ul>
+            <button class="burger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+
+        </nav>
+
+
+    </header>
+
+
+    <div class="stripe"></div>
+
+    <main>
+
+        <!-- VELKOMMEN -->
+        <section class="welcome container" id="om-os">
+
+            <div class="welcome-text">
+                <div class="eyebrow">
+                    <span>OM OS</span>
+                    <span class="eyebrow-line"></span>
+                </div>
+
+                <h1>Velkommen til<br>Mojoe</h1>
+            </div>
+
+            <div class="hero-image">
+                <img src="./imgs/mojoesne.GIF">
+            </div>
+
+        </section>
+
+        <section class="contact-hours container" id="kontakt">
+
+            <div class="contact-info">
+                <h2>Kontakt os</h2>
+
+                <p>
+                    MJ Gothersgade ApS<br>
+                    Gothersgade 26, 1123 København
+                </p>
+
+                <p>
+                    E-mail:
+                    <a href="mailto:info@gothersgade26.dk">
+                        info@gothersgade26.dk
+                    </a>
+                    <br>
+
+                    Telefon:
+                    <a href="tel:+4549909000">
+                        +45 49 90 90 00
+                    </a>
+                </p>
+            </div>
+
+            <div class="opening-hours">
+                <h2>Åbningstider</h2>
+
+                <div class="hours-row">
+                    <span>Mandag - Onsdag:</span>
+                    <span>08:00 - 23:00</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Torsdag - Fredag:</span>
+                    <span>08:00 - 24:00</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Lørdag:</span>
+                    <span>08:30 - 24:00</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Søndag:</span>
+                    <span>08:30 - 23:00</span>
+                </div>
+            </div>
+
+        </section>
+
+        <h2 class="form-heading">Skriv til os her:</h2>
+        <section class="contact-form-section container">
+
+            <form id="contact-form">
+                <img src="./imgs/grøntlogo.png" alt="Mojoe" class="contact-logo">
+                <div class="form-top">
+                    <input type="text" name="name" placeholder="Navn *" aria-label="Navn" required>
+
+                    <input type="email" name="email" placeholder="E-mail *" aria-label="E-mail" required>
+                </div>
+
+                <textarea name="message" placeholder="Besked *" aria-label="Besked" required></textarea>
+
+                <button type="submit" class="submit-button">
+                    Send besked
+                </button>
+
+                <p class="form-status" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <!-- VIRKSOMHEDSAFTALER -->
+        <section class="business-section container">
+
+            <div class="business-content">
+
+                <h2>Virksomhedsaftaler</h2>
+
+                <p>
+                    Er I en nærliggende virksomhed, som ønsker en mere
+                    daglig gang på vores café/restaurant eller måske i
+                    forvejen bruger os til jeres kaffemøder, så tilbyder
+                    vi specialaftaler.
+                </p>
+
+                <p>
+                    Det kunne også være en fast månedlig fredagsbar
+                    for jeres ansatte?
+                </p>
+
+                <p>
+                    Vi kalder det en ven-af-huset aftale, som udløser
+                    nogle gode rabatter.
+                </p>
+
+                <form id="business-form" class="business-form">
+
+                    <input type="text" name="company" placeholder="Virksomhedens navn *" aria-label="Virksomhedens navn"
+                        required>
+
+                    <input type="text" name="contact-person" placeholder="Kontaktpersonens navn *"
+                        aria-label="Kontaktpersonens navn" required>
+
+                    <input type="tel" name="phone" placeholder="Kontaktpersonens tlf. nr. *"
+                        aria-label="Kontaktpersonens telefonnummer" required>
+
+                    <textarea name="business-message" placeholder="Besked *" aria-label="Besked om virksomhedsaftale"
+                        required></textarea>
+
+                    <button type="submit" class="submit-button">
+                        Send besked
+                    </button>
+
+                    <p class="form-status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+            <div class="plant-illustration">
+                <img src="./imgs/gren.png" alt="Grøn planteillustration">
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+    <div class="stripe"></div>
+    <!-- FOOTER -->
+    <footer class="menu-footer">
+
+        <div class="menu-footer__brand">
+            <img class="menu-footer__logo" src="./billeder/mojoelogo.webp" alt="Mojoe logo">
+            <p>Dit hjørne på Gothersgade.</p>
+        </div>
+
+        <div class="menu-footer__column">
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">KONTAKT</h3>
+                <p>
+                    <a href="tel:+4549900900">+45 49 90 09 00</a>
+                    <a href="mailto:info@gothersgade26.dk">
+                        info@gothersgade26.dk
+                    </a>
+                </p>
+            </div>
+
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">FØLG MED PÅ</h3>
+                <p>
+                    Instagram<br>
+                    Facebook
+                </p>
+            </div>
+        </div>
+
+        <div class="menu-footer__column">
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">FIND OS PÅ</h3>
+                <p>
+                    Gothersgade 26<br>
+                    1123 København K
+                </p>
+            </div>
+
+            <div class="menu-footer__group">
+                <h3 class="menu-footer__heading">KIG IND</h3>
+                <p>
+                    Menu<br>
+                    Drikkekort<br>
+                    Book bord
+                </p>
+            </div>
+        </div>
+
+        <div class="menu-footer__bottom">
+            <p class="menu-footer__name">Mojoe Kitchen & Bar</p>
+            <p>Kaffe om dagen. Cocktails om aftenen.</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
